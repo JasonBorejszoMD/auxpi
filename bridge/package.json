@@ -1,0 +1,21 @@
+{
+  "name": "flue-bridge",
+  "version": "1.0.0",
+  "description": "FlueBridge: session-bound evidence recorder for Pi sessions, bridged into the Flue workflow.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "evidence",
+    "session",
+    "transcript"
+  ],
+  "license": "Apache-2.0",
+  "pi": {
+    "extensions": [
+      "./extensions/pibridge.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

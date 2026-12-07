@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "local.fluebridge",
+  "name": "FlueBridge",
+  "version": "0.2.0",
+  "description": "Session-bound evidence recorder: mirrors each session's transcript, metadata and hashes under <workspace>/.pibridge/",
+  "main": "main.js",
+  "permissions": [
+    "session.read.all",
+    "fs.read",
+    "fs.write"
+  ],
+  "fs": {
+    "read": {
+      "root": "workspace",
+      "scope": [
+        ".pibridge/**",
+        ".pibridge-*"
+      ]
+    },
+    "write": {
+      "root": "workspace",
+      "scope": [
+        ".pibridge/**",
+        ".pibridge-*"
+      ]
+    }
+  },
+  "activationEvents": [
+    "onStartup"
+  ]
+}
