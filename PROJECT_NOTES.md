@@ -8,9 +8,6 @@ Pi is one product with several modes, kept in subfolders so they stay separate b
 
 - `bridge/` — FlueBridge: session-bound evidence recorder, packaged as an installable
   `pi-package` (own git repo, README, publishing TODO).
-- `sidecar/` — the retired sidecar-era tools (`start_sidecar.sh`, `pi_sidecar.py`,
-  `pi_run_summary.py`, `start_pi_run.sh`), kept for reference only. RETIRED and replaced
-  by FlueBridge (the bridge), which is session-ID bound instead of mtime-bound.
 - `.agents/servers/` — MCP server definitions (pre-existing).
 
 ## Open items
@@ -19,5 +16,5 @@ Pi is one product with several modes, kept in subfolders so they stay separate b
 
 - [ ] KoboldCpp launch passes the server password as a CLI argument (`--password`), visible in `ps`. Not a concern for the current trusted local test lane; replace with an env/file-based option before any context where local process visibility is a real risk.
 
-- [ ] Decide whether sidecar/ stays or is archived to the 4TB once the bridge fully replaces it.
+- [x] CLOSED 2026-12-16: `sidecar/` removed from the repo by owner direction - the Pi bridge (direct RPC) is the only path. The files remain in git history if ever needed; nothing was archived to the 4TB.
 - [ ] New Pi modes get their own subfolder here rather than a second top-level project.
