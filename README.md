@@ -18,5 +18,10 @@ OpenCode GO provider and KoboldCpp's built-in engine used to load the offline
 models.
 Vision testing was not included; vision-based tests will be added soon.
 
+## Built with SubQ Savant
+
+This project is developed with SubQ Savant as part of the AuxFlue agent
+fabric.
+
 > This GitHub release - from the Flue side, the Pi side and the Hermes side - is
 > posted in the spirit of the SubQ Savant competition.
