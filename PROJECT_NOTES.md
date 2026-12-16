@@ -12,7 +12,7 @@ Pi is one product with several modes, kept in subfolders so they stay separate b
 
 ## Open items
 
-- [ ] BUG (upstream, Pi Desktop): plugin import dialog shows every option grayed out and cannot select a plugin directory; workaround is manual install into `~/.pi-desktop/plugins/installed/` + `registry.json` entry. Pi-side only - not replicable from Flue or Hermes. Observed on Pi CLI 1.4.0 (release 1.4.0) and PI-Desktop 0.24.0 (owner-verified); may be version-specific, re-check after Pi upgrades.
+- [ ] BUG (upstream, Pi Desktop): plugin import dialog shows every option grayed out and cannot select a plugin directory; workaround is manual install into `~/.pi-desktop/plugins/installed/` + `registry.json` entry. Pi-side only - not replicable from Flue or Hermes. Observed on Pi CLI 1.4.0 (release 1.4.0) and PI-Desktop 0.24.0; may be version-specific, re-check after Pi upgrades.
 
 - [ ] KoboldCpp launch passes the server password as a CLI argument (`--password`), visible in `ps`. Not a concern for the current trusted local test lane; replace with an env/file-based option before any context where local process visibility is a real risk.
 
