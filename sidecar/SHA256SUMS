@@ -1,0 +1,4 @@
+67829c864dad88a90e17ecb4822d67af45e6810b31e62e1d75514faba9e3b7da  /srv/auxilium/projects/AuxPi/sidecar/pi_run_summary.py
+4b94fb93ace3225a3c912477422c2ee749a6b3c461e290ed0f24b2e8f0b12a04  /srv/auxilium/projects/AuxPi/sidecar/pi_sidecar.py
+9651e4cd09a626daffa44f4b016f9b1ffdc2ddc024b254efe036e8a3709045d8  /srv/auxilium/projects/AuxPi/sidecar/start_pi_run.sh
+0e9e5e7590af8372242550c77e150c0f5fae8d0a6c1e7a9de9d60a964b8a21c1  /srv/auxilium/projects/AuxPi/sidecar/start_sidecar.sh
