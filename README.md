@@ -10,5 +10,9 @@ alongside the Flue harness.
   hashes to disk, keyed by the exact session ID, so a run can never attach to the
   wrong session. See `bridge/README.md`.
 
+All orchestration testing and model testing was done via KoboldCpp, with the added
+OpenCode GO provider and KoboldCpp's built-in engine used to load the offline
+models.
+
 > This GitHub release - from the Flue side, the Pi side and the Hermes side - is
 > posted in the spirit of the SubQ Savant competition.
