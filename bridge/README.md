@@ -24,13 +24,14 @@ binding.
 ## Install
 
 ```bash
-# from npm (once published):
-pi install npm:flue-bridge@1.0.0
+# from npm - NOT yet published (the package name `flue-bridge` is a placeholder):
+# pi install npm:flue-bridge@1.0.0
 
-# from git:
-pi install git:github.com/<owner>/flue-bridge@v1
+# from git - repo github.com/JasonBorejszoMD/auxpi, package in bridge/
+# (no v1 tag exists yet):
+# pi install git:github.com/JasonBorejszoMD/auxpi@v1
 
-# try it for one invocation without adding it to settings:
+# works today - try it for one invocation without adding it to settings:
 pi -e ./path/to/this/package
 ```
 
@@ -91,7 +92,7 @@ bridge, each its own package), while the Pi and Hermes communities get one
 each. The bridges' code is completely different on each side - they are not
 one package shared across communities.
 
-A separate Flue-side package, the bwrap sandbox adapter
+A separate Flue-side package, the sandbox layer
 (`AuxFlue/sandbox/`), may also be published to the Flue community; it is not a
 bridge.
 
