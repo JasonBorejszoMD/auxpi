@@ -14,6 +14,11 @@ each other in both directions.
 > for the framework itself, its sandbox isolation, authority model and
 > qualification suites.
 
+> AuxFlue is Auxilium's harness built on the [Flue](https://github.com/withastro/flue)
+> framework - not a replacement for it. Flue provides the agent/sandbox
+> foundation; AuxFlue adds our isolation layer, authority model, bridges and
+> qualification suites on top.
+
 ## What is in here
 
 - `bridge/` - **FlueBridge**, the Pi-side bridge: a Pi extension that mirrors each
