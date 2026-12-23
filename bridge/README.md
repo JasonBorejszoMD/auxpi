@@ -15,6 +15,24 @@ old one, and the evidence lands on the wrong run. FlueBridge binds by session
 ID: the ID is the key, and `latest-session.json` is deliberately never used for
 binding.
 
+## Context stats (`extensions/context-stats.ts`)
+
+The second extension in this package. FlueBridge records the evidence;
+context-stats tells you how much room is left while you are producing it.
+
+| Surface | What it gives you |
+|---|---|
+| tool `context_stats` | tokens used / window / percent / remaining, plus session totals |
+| command `/context` | the same snapshot in the TUI |
+
+Session totals: input, output, cache read, cache write, total tokens, cost,
+cache hit rate, model calls. Context figures come from `ctx.getContextUsage()`;
+totals are aggregated from the session entries, so they match what the runtime
+already reports.
+
+Pairs naturally with `compaction.enabled: false` in project settings - keep the
+automatic summariser out of the way and compact on purpose.
+
 ## Requirements
 
 - Pi coding agent (the package declares `@earendil-works/pi-coding-agent` as a
@@ -44,6 +62,7 @@ The package carries the `pi-package` keyword and loads its extension from
 |---|---|
 | `/pibridge` | Show this session's ID and its evidence directory. |
 | `/pibridge pair <run-dir>` | Bind this session to a run folder explicitly; writes `<run-dir>/pibridge-session.json` with the session ID, evidence dir and pairing time. |
+| `/context` | Show context-window usage and session token totals. |
 
 The command is still named `pibridge` in v1.0.0; renaming it to `/fluebridge`
 is planned together with the installed-copy migration.

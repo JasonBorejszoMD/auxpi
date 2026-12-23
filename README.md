@@ -24,6 +24,9 @@ each other in both directions.
 - `bridge/` - **FlueBridge**, the Pi-side bridge: a Pi extension that mirrors each
   session's transcript, metadata and hashes to disk, keyed by the exact session
   ID, so a run can never attach to the wrong session. See `bridge/README.md`.
+- `bridge/extensions/context-stats.ts` - a meter for the run: live context-window
+  usage and the session's token totals, exposed as the `context_stats` tool and
+  the `/context` command. See `bridge/README.md`.
 
 ## Why FlueBridge exists
 
@@ -69,6 +72,27 @@ The evidence home is resolved in this order:
 All orchestration and model testing was done via KoboldCpp, with the added
 OpenCode GO provider and KoboldCpp's built-in engine used to load the offline
 models. Vision testing was not included; vision-based tests will be added soon.
+
+## Context stats - know your window before it knows you
+
+> Long-horizon work deserves a fuel gauge, not a guess.
+
+Every token in the window is a token you paid for. `context-stats` puts the meter
+in your hands:
+
+- **`context_stats`** - the agent asks, any time: tokens used, window size,
+  percentage, tokens remaining.
+- **`/context`** - you ask, one keystroke: the same snapshot in the TUI.
+- **Session truth, not just position** - input, output, cache reads and writes,
+  cost, cache hit rate and model calls, so you can see what the run has cost as
+  well as where it stands.
+
+Which means you compact when *you* decide, not when an automatic summariser
+decides for you. Set `compaction.enabled: false` and nothing disappears behind
+your back.
+
+No network, no telemetry, no uploads. It reads the runtime's own numbers and
+hands them back.
 
 ## Where this fits
 
